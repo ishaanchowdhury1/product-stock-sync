@@ -1,0 +1,91 @@
+{
+  "_comment": "All tunable settings live here so the script can be reused for new extracts without code changes.",
+
+  "product_columns": {
+    "parent_name": ["parent_product_name", "product name", "product"],
+    "child_name": ["child_product_name", "variant", "variant name"],
+    "item_code": ["item_code", "sku", "item code"],
+    "sale_price": ["price", "sale price", "selling price"],
+    "mrp": ["mrp_price", "mrp"],
+    "stock": ["stock", "stock quantity", "stock qty"],
+    "pack_qty": ["quantity", "pack quantity"],
+    "pack_unit": ["unit", "uom"],
+    "category": ["category"],
+    "sub_category": ["sub-category", "sub category", "subcategory"]
+  },
+
+  "farmer_columns": {
+    "name": ["product name", "product", "item"],
+    "category": ["product category", "category"],
+    "delivered_qty": ["delivered qnty", "delivered quantity", "delivered qty", "delivered"],
+    "unit": ["unit", "uom"],
+    "pack_size": ["pack size"],
+    "pack_count": ["count of pack", "pack count", "no of packs"],
+    "sale_price": ["sale price", "selling price", "price"],
+    "mrp": ["mrp", "mrp price"]
+  },
+
+  "matching": {
+    "auto_match_score": 88,
+    "review_score": 65,
+    "min_margin_over_runner_up": 8,
+    "core_token_min_similarity": 85,
+    "pack_size_tolerance": 0.10,
+    "inactive_category_names": ["Not Used"],
+    "active_listing_bonus": 3,
+    "category_mismatch_penalty": 15,
+    "unit_mismatch_penalty": 15,
+    "missing_core_token_cap": 50
+  },
+
+  "stock_mode": "packs",
+  "_stock_mode_help": "packs = convert delivered quantity into the catalogue variant's pack units (e.g. 2 kg delivered into a 250 gm variant = +8). raw = add the Delivered Quantity number as it is.",
+
+  "produce_categories": {
+    "farmer": ["vegetables", "leafy vegetables", "fruits", "salads", "exotic vegetables", "herbs"],
+    "catalogue": ["veggies & fruits", "vegetables", "leafy vegetables", "fruits", "salads", "fresh baskets"]
+  },
+
+  "noise_words": [
+    "natural", "naturally", "fresh", "desi", "organic", "pc", "pcs", "piece", "pieces",
+    "approx", "the", "of", "and", "with", "grown", "ripen", "ripened", "nos", "no"
+  ],
+
+  "generic_words": [
+    "leaf", "leaves", "green", "local", "small", "big", "large", "medium", "baby", "long", "round",
+    "ooty", "nashik", "kashmir", "manali", "bangalore", "hybrid", "country", "farm", "premium"
+  ],
+
+  "noise_patterns": [
+    "\\(?\\s*\\d+\\s*(rs|₹)[^)]*\\)?",
+    "\\([^)]*(refund|delivery|pre-order|preorder|offer|discount|tue|fri|weekly|subscribe)[^)]*\\)",
+    "\\b(day after delivery|discounted)\\b"
+  ],
+
+  "synonyms": {
+    "palak": "spinach",
+    "pudina": "mint",
+    "gobhi": "cauliflower",
+    "gobi": "cauliflower",
+    "phool gobhi": "cauliflower",
+    "patta gobhi": "cabbage",
+    "kela": "banana",
+    "kachha kela": "raw banana",
+    "papita": "papaya",
+    "chukandar": "beetroot",
+    "beet root": "beetroot",
+    "shimla mirch": "capsicum",
+    "bell pepper": "capsicum",
+    "dhaniya": "coriander",
+    "lauki": "bottle gourd",
+    "salad patta": "lettuce",
+    "jamrul": "rose apple",
+    "panneer": "rose apple"
+  },
+
+  "units": {
+    "weight_g": {"g": 1, "gm": 1, "gms": 1, "gram": 1, "grams": 1, "kg": 1000, "kgs": 1000, "kilo": 1000},
+    "volume_ml": {"ml": 1, "ltr": 1000, "l": 1000, "litre": 1000, "liter": 1000},
+    "count": {"piece": 1, "pc": 1, "pcs": 1, "nos": 1, "bundle": 1, "punnet": 1, "pack": 1, "dozen": 12}
+  }
+}
